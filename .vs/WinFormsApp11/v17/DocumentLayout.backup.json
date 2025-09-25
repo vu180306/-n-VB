@@ -1,0 +1,85 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\ngohoangvu\\winformsapp11\\winformsapp11\\frmqlsv.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|solutionrelative:winformsapp11\\frmqlsv.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\ngohoangvu\\winformsapp11\\winformsapp11\\frmstudent.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|solutionrelative:winformsapp11\\frmstudent.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\ngohoangvu\\winformsapp11\\winformsapp11\\frmstudent.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|solutionrelative:winformsapp11\\frmstudent.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|c:\\users\\admin\\onedrive\\m\u00E1y t\u00EDnh\\ngohoangvu\\winformsapp11\\winformsapp11\\frmqlsv.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{DB033646-706E-427D-BD6F-80A5F4CCDE7B}|WinFormsApp11\\QLSV.vbproj|solutionrelative:winformsapp11\\frmqlsv.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmQLSV.vb",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmQLSV.vb",
+              "RelativeDocumentMoniker": "WinFormsApp11\\frmQLSV.vb",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmQLSV.vb",
+              "RelativeToolTip": "WinFormsApp11\\frmQLSV.vb",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAcwHsAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-21T04:15:56.996Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "frmStudent.vb",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmStudent.vb",
+              "RelativeDocumentMoniker": "WinFormsApp11\\frmStudent.vb",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmStudent.vb",
+              "RelativeToolTip": "WinFormsApp11\\frmStudent.vb",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwC8AAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T06:27:04.214Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmStudent.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmStudent.vb",
+              "RelativeDocumentMoniker": "WinFormsApp11\\frmStudent.vb",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmStudent.vb [Design]",
+              "RelativeToolTip": "WinFormsApp11\\frmStudent.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-09-23T06:24:30.724Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "frmQLSV.vb [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmQLSV.vb",
+              "RelativeDocumentMoniker": "WinFormsApp11\\frmQLSV.vb",
+              "ToolTip": "C:\\Users\\Admin\\OneDrive\\M\u00E1y t\u00EDnh\\ngohoangvu\\WinFormsApp11\\WinFormsApp11\\frmQLSV.vb [Design]",
+              "RelativeToolTip": "WinFormsApp11\\frmQLSV.vb [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2025-08-23T12:34:15.576Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
